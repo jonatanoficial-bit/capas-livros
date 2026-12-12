@@ -1,0 +1,7 @@
+VENDE.AI - CAPAS WEBP
+
+Este pacote reúne a primeira capa processada anteriormente e as 12 capas do lote recebido em 12/12/2026.
+
+Padrão aplicado ao lote: recorte somente da frente, remoção da contracapa e lombada, largura de 800 px, WebP qualidade 82. A arte, textos e cores foram preservados, sem redesenho.
+
+Confira o manifesto.csv para títulos, dimensões e tamanhos. Antes de cadastrar as URLs no painel, associe cada arquivo ao registro correto do catálogo.
